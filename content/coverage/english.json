@@ -1,0 +1,2134 @@
+{
+  "subject": "english",
+  "books": [
+    {
+      "bookId": "english-1a",
+      "reviewedPdfPages": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67
+      ],
+      "items": [
+        {
+          "id": "a-starter",
+          "title": "Starter问候、告别、介绍姓名",
+          "printedPages": "2—3",
+          "pdfPage": 7,
+          "kind": "对话",
+          "targets": [
+            "Hello/Hi",
+            "Bye/Goodbye",
+            "Good morning/afternoon",
+            "I’m ... / My name is ...",
+            "What’s your name?"
+          ],
+          "lessonIds": [
+            "english-greetings",
+            "english-name",
+            "english-day-greetings"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "a1-audio-gap",
+          "title": "School原音频缺口",
+          "printedPages": "2—11",
+          "pdfPage": 7,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "a1-opening",
+          "title": "School opening",
+          "printedPages": "4—5",
+          "pdfPage": 9,
+          "kind": "对话",
+          "targets": [
+            "I have a ruler/pencil/book"
+          ],
+          "lessonIds": [
+            "english-show-and-have"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；原完整分镜、贴纸交互和原录音未重制，独立听说由家长确认。"
+        },
+        {
+          "id": "a1-words",
+          "title": "School words",
+          "printedPages": "6",
+          "pdfPage": 11,
+          "kind": "词汇",
+          "targets": [
+            "book",
+            "ruler",
+            "pencil",
+            "schoolbag",
+            "teacher"
+          ],
+          "lessonIds": [
+            "english-school-objects",
+            "english-ruler-teacher"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；原完整分镜、贴纸交互和原录音未重制，独立听说由家长确认。"
+        },
+        {
+          "id": "a1-chant",
+          "title": "School chant",
+          "printedPages": "6",
+          "pdfPage": 11,
+          "kind": "歌谣",
+          "targets": [
+            "五词节奏辨认与接词"
+          ],
+          "lessonIds": [
+            "english-school-objects"
+          ],
+          "status": "sample-ready",
+          "note": "有实际原创节奏与人工观察；非原曲。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "a1-actions",
+          "title": "School actions",
+          "printedPages": "6",
+          "pdfPage": 11,
+          "kind": "对话",
+          "targets": [
+            "Stand up",
+            "Sit down",
+            "Show me your pencil"
+          ],
+          "lessonIds": [
+            "english-class-actions"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；原完整分镜、贴纸交互和原录音未重制，独立听说由家长确认。"
+        },
+        {
+          "id": "a1-dialogue",
+          "title": "School dialogue",
+          "printedPages": "7",
+          "pdfPage": 12,
+          "kind": "对话",
+          "targets": [
+            "I have a ..."
+          ],
+          "lessonIds": [
+            "english-show-and-have"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；原完整分镜、贴纸交互和原录音未重制，独立听说由家长确认。"
+        },
+        {
+          "id": "a1-lesson3",
+          "title": "School lesson3",
+          "printedPages": "8",
+          "pdfPage": 13,
+          "kind": "对话",
+          "targets": [
+            "Open/Close your eyes",
+            "What’s missing?"
+          ],
+          "lessonIds": [
+            "english-open-close"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；原完整分镜、贴纸交互和原录音未重制，独立听说由家长确认。"
+        },
+        {
+          "id": "a1-song",
+          "title": "School song",
+          "printedPages": "8",
+          "pdfPage": 13,
+          "kind": "歌谣",
+          "targets": [
+            "I have与学校物品的语言唱读"
+          ],
+          "lessonIds": [
+            "english-open-close"
+          ],
+          "status": "sample-ready",
+          "note": "有实际原创节奏与人工观察；非原曲。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "a1-review",
+          "title": "School review",
+          "printedPages": "9",
+          "pdfPage": 14,
+          "kind": "复习",
+          "targets": [
+            "学校词句综合回忆与贴纸自评"
+          ],
+          "lessonIds": [
+            "english-school-review"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；原完整分镜、贴纸交互和原录音未重制，独立听说由家长确认。"
+        },
+        {
+          "id": "a1-story",
+          "title": "School story",
+          "printedPages": "10—11",
+          "pdfPage": 15,
+          "kind": "故事",
+          "targets": [
+            "Show me",
+            "Open it/your book",
+            "Good night/morning"
+          ],
+          "lessonIds": [
+            "english-school-story"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；原完整分镜、贴纸交互和原录音未重制，独立听说由家长确认。"
+        },
+        {
+          "id": "english-a2-opening",
+          "title": "Face开篇情境",
+          "printedPages": "12—13",
+          "pdfPage": 17,
+          "kind": "对话",
+          "targets": [
+            "Touch your ...",
+            "This is my ..."
+          ],
+          "lessonIds": [
+            "english-a2-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-a2-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "12—19",
+          "pdfPage": 17,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a2-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "14",
+          "pdfPage": 19,
+          "kind": "词汇",
+          "targets": [
+            "face",
+            "ear",
+            "eye",
+            "nose",
+            "mouth"
+          ],
+          "lessonIds": [
+            "english-a2-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a2-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "14",
+          "pdfPage": 19,
+          "kind": "歌谣",
+          "targets": [
+            "Face，nose，ear；说一个，轻轻指一处。"
+          ],
+          "lessonIds": [
+            "english-a2-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a2-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "15",
+          "pdfPage": 20,
+          "kind": "对话",
+          "targets": [
+            "Touch your ...",
+            "This is my ..."
+          ],
+          "lessonIds": [
+            "english-a2-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a2-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "16",
+          "pdfPage": 21,
+          "kind": "对话",
+          "targets": [
+            "This is my eye/ear",
+            "This is my ruler/pencil"
+          ],
+          "lessonIds": [
+            "english-a2-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a2-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "16",
+          "pdfPage": 21,
+          "kind": "歌谣",
+          "targets": [
+            "This is my nose；This is my ear；轮到你，换一处。"
+          ],
+          "lessonIds": [
+            "english-a2-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a2-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "17",
+          "pdfPage": 22,
+          "kind": "复习",
+          "targets": [
+            "face",
+            "ear",
+            "eye",
+            "nose",
+            "mouth",
+            "Touch your ...",
+            "This is my ..."
+          ],
+          "lessonIds": [
+            "english-a2-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-a2-story-coverage",
+          "title": "Story Time",
+          "printedPages": "18—19",
+          "pdfPage": 23,
+          "kind": "故事",
+          "targets": [
+            "Touch your tail",
+            "I have no tail"
+          ],
+          "lessonIds": [
+            "english-a2-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-a3-opening",
+          "title": "Animals开篇情境",
+          "printedPages": "20—21",
+          "pdfPage": 25,
+          "kind": "对话",
+          "targets": [
+            "What’s this?",
+            "It’s a ..."
+          ],
+          "lessonIds": [
+            "english-a3-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-a3-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "20—27",
+          "pdfPage": 25,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a3-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "22",
+          "pdfPage": 27,
+          "kind": "词汇",
+          "targets": [
+            "cat",
+            "dog",
+            "bird",
+            "tiger",
+            "monkey"
+          ],
+          "lessonIds": [
+            "english-a3-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a3-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "22",
+          "pdfPage": 27,
+          "kind": "歌谣",
+          "targets": [
+            "Cat，dog，bird；听到谁，找到谁。"
+          ],
+          "lessonIds": [
+            "english-a3-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a3-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "23",
+          "pdfPage": 28,
+          "kind": "对话",
+          "targets": [
+            "What’s this?",
+            "It’s a ..."
+          ],
+          "lessonIds": [
+            "english-a3-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a3-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "24",
+          "pdfPage": 29,
+          "kind": "对话",
+          "targets": [
+            "Act like a monkey",
+            "It’s a bird"
+          ],
+          "lessonIds": [
+            "english-a3-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a3-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "24",
+          "pdfPage": 29,
+          "kind": "歌谣",
+          "targets": [
+            "What’s this？It’s a cat；换一个，换一句。"
+          ],
+          "lessonIds": [
+            "english-a3-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a3-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "25",
+          "pdfPage": 30,
+          "kind": "复习",
+          "targets": [
+            "cat",
+            "dog",
+            "bird",
+            "tiger",
+            "monkey",
+            "What’s this?",
+            "It’s a ..."
+          ],
+          "lessonIds": [
+            "english-a3-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-a3-story-coverage",
+          "title": "Story Time",
+          "printedPages": "26—27",
+          "pdfPage": 31,
+          "kind": "故事",
+          "targets": [
+            "Good morning",
+            "What’s this?",
+            "Bye-bye"
+          ],
+          "lessonIds": [
+            "english-a3-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-a-revision1-coverage",
+          "title": "Revision 1",
+          "printedPages": "28—29",
+          "pdfPage": 33,
+          "kind": "复习",
+          "targets": [
+            "School",
+            "Face",
+            "Animals"
+          ],
+          "lessonIds": [
+            "english-a-revision1"
+          ],
+          "status": "sample-ready",
+          "note": "有跨单元词句选择题与换材料人工任务，原书骰子棋盘与原音频未数字化。"
+        },
+        {
+          "id": "english-a4-opening",
+          "title": "Numbers开篇情境",
+          "printedPages": "30—31",
+          "pdfPage": 35,
+          "kind": "对话",
+          "targets": [
+            "How many ... are there?",
+            "Five/Nine"
+          ],
+          "lessonIds": [
+            "english-a4-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-a4-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "30—37",
+          "pdfPage": 35,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a4-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "32",
+          "pdfPage": 37,
+          "kind": "词汇",
+          "targets": [
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten"
+          ],
+          "lessonIds": [
+            "english-a4-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a4-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "32",
+          "pdfPage": 37,
+          "kind": "歌谣",
+          "targets": [
+            "One，two，three，停一停；four，five，six，再数清。"
+          ],
+          "lessonIds": [
+            "english-a4-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a4-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "33",
+          "pdfPage": 38,
+          "kind": "对话",
+          "targets": [
+            "How many ... are there?",
+            "Five/Nine"
+          ],
+          "lessonIds": [
+            "english-a4-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a4-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "34",
+          "pdfPage": 39,
+          "kind": "对话",
+          "targets": [
+            "How many dogs are there?",
+            "Six"
+          ],
+          "lessonIds": [
+            "english-a4-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a4-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "34",
+          "pdfPage": 39,
+          "kind": "歌谣",
+          "targets": [
+            "How many？数一数；seven，eight，nine，ten，换一组再来。"
+          ],
+          "lessonIds": [
+            "english-a4-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a4-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "35",
+          "pdfPage": 40,
+          "kind": "复习",
+          "targets": [
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten",
+            "How many ... are there?",
+            "Five/Nine"
+          ],
+          "lessonIds": [
+            "english-a4-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-a4-story-coverage",
+          "title": "Story Time",
+          "printedPages": "36—37",
+          "pdfPage": 41,
+          "kind": "故事",
+          "targets": [
+            "Thank you",
+            "How many are there?",
+            "Let’s share"
+          ],
+          "lessonIds": [
+            "english-a4-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-a5-opening",
+          "title": "Colours开篇情境",
+          "printedPages": "38—39",
+          "pdfPage": 43,
+          "kind": "对话",
+          "targets": [
+            "What colour is it?",
+            "It’s yellow/black"
+          ],
+          "lessonIds": [
+            "english-a5-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-a5-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "38—45",
+          "pdfPage": 43,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a5-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "40",
+          "pdfPage": 45,
+          "kind": "词汇",
+          "targets": [
+            "red",
+            "yellow",
+            "blue",
+            "green",
+            "black"
+          ],
+          "lessonIds": [
+            "english-a5-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a5-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "40",
+          "pdfPage": 45,
+          "kind": "歌谣",
+          "targets": [
+            "Red，blue，green；看看周围，找到一种。"
+          ],
+          "lessonIds": [
+            "english-a5-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a5-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "41",
+          "pdfPage": 46,
+          "kind": "对话",
+          "targets": [
+            "What colour is it?",
+            "It’s yellow/black"
+          ],
+          "lessonIds": [
+            "english-a5-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a5-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "42",
+          "pdfPage": 47,
+          "kind": "对话",
+          "targets": [
+            "What’s this?",
+            "How many ...?",
+            "What colour is it?"
+          ],
+          "lessonIds": [
+            "english-a5-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a5-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "42",
+          "pdfPage": 47,
+          "kind": "歌谣",
+          "targets": [
+            "What colour？Yellow；换一件，black；听清再来。"
+          ],
+          "lessonIds": [
+            "english-a5-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a5-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "43",
+          "pdfPage": 48,
+          "kind": "复习",
+          "targets": [
+            "red",
+            "yellow",
+            "blue",
+            "green",
+            "black",
+            "What colour is it?",
+            "It’s yellow/black"
+          ],
+          "lessonIds": [
+            "english-a5-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-a5-story-coverage",
+          "title": "Story Time",
+          "printedPages": "44—45",
+          "pdfPage": 49,
+          "kind": "故事",
+          "targets": [
+            "a red balloon",
+            "a big black balloon",
+            "Help"
+          ],
+          "lessonIds": [
+            "english-a5-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-a6-opening",
+          "title": "Fruit开篇情境",
+          "printedPages": "46—47",
+          "pdfPage": 51,
+          "kind": "对话",
+          "targets": [
+            "Do you like apples/pears/bananas?",
+            "Yes, I do. / No, I don’t."
+          ],
+          "lessonIds": [
+            "english-a6-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-a6-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "46—53",
+          "pdfPage": 51,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a6-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "48",
+          "pdfPage": 53,
+          "kind": "词汇",
+          "targets": [
+            "apple",
+            "pear",
+            "banana",
+            "orange"
+          ],
+          "lessonIds": [
+            "english-a6-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a6-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "48",
+          "pdfPage": 53,
+          "kind": "歌谣",
+          "targets": [
+            "Apple，pear，orange；banana，换一张。"
+          ],
+          "lessonIds": [
+            "english-a6-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a6-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "49",
+          "pdfPage": 54,
+          "kind": "对话",
+          "targets": [
+            "Do you like apples/pears/bananas?",
+            "Yes, I do. / No, I don’t."
+          ],
+          "lessonIds": [
+            "english-a6-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a6-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "50",
+          "pdfPage": 55,
+          "kind": "对话",
+          "targets": [
+            "Do you like ...?",
+            "apples/cats/dogs/colours"
+          ],
+          "lessonIds": [
+            "english-a6-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-a6-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "50",
+          "pdfPage": 55,
+          "kind": "歌谣",
+          "targets": [
+            "Do you like pears？听完再答；Yes或No，按你想法。"
+          ],
+          "lessonIds": [
+            "english-a6-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-a6-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "51",
+          "pdfPage": 56,
+          "kind": "复习",
+          "targets": [
+            "apple",
+            "pear",
+            "banana",
+            "orange",
+            "Do you like apples/pears/bananas?",
+            "Yes, I do. / No, I don’t."
+          ],
+          "lessonIds": [
+            "english-a6-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-a6-story-coverage",
+          "title": "Story Time",
+          "printedPages": "52—53",
+          "pdfPage": 57,
+          "kind": "故事",
+          "targets": [
+            "A gift for you",
+            "Do you like fish/bananas?"
+          ],
+          "lessonIds": [
+            "english-a6-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-a-revision2-coverage",
+          "title": "Revision 2",
+          "printedPages": "54—55",
+          "pdfPage": 59,
+          "kind": "复习",
+          "targets": [
+            "Numbers",
+            "Colours",
+            "Fruit"
+          ],
+          "lessonIds": [
+            "english-a-revision2"
+          ],
+          "status": "sample-ready",
+          "note": "有跨单元词句选择题与换材料人工任务，原书骰子棋盘与原音频未数字化。"
+        }
+      ]
+    },
+    {
+      "bookId": "english-1b",
+      "reviewedPdfPages": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "items": [
+        {
+          "id": "english-b1-opening",
+          "title": "Classroom开篇情境",
+          "printedPages": "2—3",
+          "pdfPage": 6,
+          "kind": "对话",
+          "targets": [
+            "Where is the ruler?",
+            "It’s on/in/under ..."
+          ],
+          "lessonIds": [
+            "english-b1-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-b1-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "2—9",
+          "pdfPage": 6,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b1-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "4",
+          "pdfPage": 8,
+          "kind": "词汇",
+          "targets": [
+            "desk",
+            "chair",
+            "blackboard",
+            "on",
+            "under",
+            "in"
+          ],
+          "lessonIds": [
+            "english-b1-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b1-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "4",
+          "pdfPage": 8,
+          "kind": "歌谣",
+          "targets": [
+            "Desk，chair，blackboard；看一看，再指到。"
+          ],
+          "lessonIds": [
+            "english-b1-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b1-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "5",
+          "pdfPage": 9,
+          "kind": "对话",
+          "targets": [
+            "Where is the ruler?",
+            "It’s on/in/under ..."
+          ],
+          "lessonIds": [
+            "english-b1-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b1-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "6",
+          "pdfPage": 10,
+          "kind": "对话",
+          "targets": [
+            "Where is the apple?",
+            "on/in/under"
+          ],
+          "lessonIds": [
+            "english-b1-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b1-letters-coverage",
+          "title": "Lesson 3 Letters in life",
+          "printedPages": "6",
+          "pdfPage": 10,
+          "kind": "词汇",
+          "targets": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "lessonIds": [
+            "english-b1-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "有具体字形/标识观察和题目，非只显示字母表；原标识插图及原录音未接入。"
+        },
+        {
+          "id": "english-b1-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "7",
+          "pdfPage": 11,
+          "kind": "复习",
+          "targets": [
+            "desk",
+            "chair",
+            "blackboard",
+            "on",
+            "under",
+            "in",
+            "Where is the ruler?",
+            "It’s on/in/under ..."
+          ],
+          "lessonIds": [
+            "english-b1-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-b1-story-coverage",
+          "title": "Story Time",
+          "printedPages": "8—9",
+          "pdfPage": 12,
+          "kind": "故事",
+          "targets": [
+            "Put my ruler in the pencil box",
+            "Where is my pencil box?",
+            "in your mouth"
+          ],
+          "lessonIds": [
+            "english-b1-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-b2-opening",
+          "title": "Room开篇情境",
+          "printedPages": "10—11",
+          "pdfPage": 14,
+          "kind": "对话",
+          "targets": [
+            "What’s behind the door?",
+            "A chair."
+          ],
+          "lessonIds": [
+            "english-b2-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-b2-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "10—17",
+          "pdfPage": 14,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b2-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "12",
+          "pdfPage": 16,
+          "kind": "词汇",
+          "targets": [
+            "light",
+            "bed",
+            "door",
+            "box",
+            "near",
+            "behind"
+          ],
+          "lessonIds": [
+            "english-b2-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b2-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "12",
+          "pdfPage": 16,
+          "kind": "歌谣",
+          "targets": [
+            "Light，bed，door，box；看清房间找一找。"
+          ],
+          "lessonIds": [
+            "english-b2-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b2-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "13",
+          "pdfPage": 17,
+          "kind": "对话",
+          "targets": [
+            "What’s behind the door?",
+            "A chair."
+          ],
+          "lessonIds": [
+            "english-b2-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b2-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "14",
+          "pdfPage": 18,
+          "kind": "对话",
+          "targets": [
+            "What’s near the light?",
+            "What’s under the desk?"
+          ],
+          "lessonIds": [
+            "english-b2-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b2-letters-coverage",
+          "title": "Lesson 3 Letters in life",
+          "printedPages": "14",
+          "pdfPage": 18,
+          "kind": "词汇",
+          "targets": [
+            "E",
+            "F",
+            "G",
+            "H"
+          ],
+          "lessonIds": [
+            "english-b2-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "有具体字形/标识观察和题目，非只显示字母表；原标识插图及原录音未接入。"
+        },
+        {
+          "id": "english-b2-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "15",
+          "pdfPage": 19,
+          "kind": "复习",
+          "targets": [
+            "light",
+            "bed",
+            "door",
+            "box",
+            "near",
+            "behind",
+            "What’s behind the door?",
+            "A chair."
+          ],
+          "lessonIds": [
+            "english-b2-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-b2-story-coverage",
+          "title": "Story Time",
+          "printedPages": "16—17",
+          "pdfPage": 20,
+          "kind": "故事",
+          "targets": [
+            "Near the light?",
+            "Under the chair?",
+            "Thank you, Mum"
+          ],
+          "lessonIds": [
+            "english-b2-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-b3-opening",
+          "title": "Toys开篇情境",
+          "printedPages": "18—19",
+          "pdfPage": 22,
+          "kind": "对话",
+          "targets": [
+            "Can I have a ...?",
+            "Sure. Here you are.",
+            "Sorry, no."
+          ],
+          "lessonIds": [
+            "english-b3-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-b3-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "18—25",
+          "pdfPage": 22,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b3-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "20",
+          "pdfPage": 24,
+          "kind": "词汇",
+          "targets": [
+            "plane",
+            "ball",
+            "doll",
+            "train",
+            "car",
+            "bear"
+          ],
+          "lessonIds": [
+            "english-b3-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b3-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "20",
+          "pdfPage": 24,
+          "kind": "歌谣",
+          "targets": [
+            "Plane，car，train；ball，doll，bear；指一个，再换一个。"
+          ],
+          "lessonIds": [
+            "english-b3-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b3-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "21",
+          "pdfPage": 25,
+          "kind": "对话",
+          "targets": [
+            "Can I have a ...?",
+            "Sure. Here you are.",
+            "Sorry, no."
+          ],
+          "lessonIds": [
+            "english-b3-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b3-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "22",
+          "pdfPage": 26,
+          "kind": "对话",
+          "targets": [
+            "Can I have a ball?",
+            "I have two.",
+            "Here you are."
+          ],
+          "lessonIds": [
+            "english-b3-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b3-letters-coverage",
+          "title": "Lesson 3 Letters in life",
+          "printedPages": "22",
+          "pdfPage": 26,
+          "kind": "词汇",
+          "targets": [
+            "I",
+            "J",
+            "K",
+            "L"
+          ],
+          "lessonIds": [
+            "english-b3-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "有具体字形/标识观察和题目，非只显示字母表；原标识插图及原录音未接入。"
+        },
+        {
+          "id": "english-b3-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "23",
+          "pdfPage": 27,
+          "kind": "复习",
+          "targets": [
+            "plane",
+            "ball",
+            "doll",
+            "train",
+            "car",
+            "bear",
+            "Can I have a ...?",
+            "Sure. Here you are.",
+            "Sorry, no."
+          ],
+          "lessonIds": [
+            "english-b3-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-b3-story-coverage",
+          "title": "Story Time",
+          "printedPages": "24—25",
+          "pdfPage": 28,
+          "kind": "故事",
+          "targets": [
+            "Can I have your ...?",
+            "I have no toys",
+            "Let’s share"
+          ],
+          "lessonIds": [
+            "english-b3-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-b-revision1-coverage",
+          "title": "Revision 1",
+          "printedPages": "26—27",
+          "pdfPage": 30,
+          "kind": "复习",
+          "targets": [
+            "Classroom",
+            "Room",
+            "Toys"
+          ],
+          "lessonIds": [
+            "english-b-revision1"
+          ],
+          "status": "sample-ready",
+          "note": "有跨单元词句选择题与换材料人工任务，原书骰子棋盘与原音频未数字化。"
+        },
+        {
+          "id": "english-b4-opening",
+          "title": "Food开篇情境",
+          "printedPages": "28—29",
+          "pdfPage": 32,
+          "kind": "对话",
+          "targets": [
+            "I’m hungry",
+            "I want ...",
+            "rice and vegetables"
+          ],
+          "lessonIds": [
+            "english-b4-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-b4-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "28—35",
+          "pdfPage": 32,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b4-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "30",
+          "pdfPage": 34,
+          "kind": "词汇",
+          "targets": [
+            "rice",
+            "noodles",
+            "vegetables",
+            "fish",
+            "chicken",
+            "eggs"
+          ],
+          "lessonIds": [
+            "english-b4-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b4-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "30",
+          "pdfPage": 34,
+          "kind": "歌谣",
+          "targets": [
+            "Rice，noodles，fish；eggs，chicken，vegetables；听完再选。"
+          ],
+          "lessonIds": [
+            "english-b4-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b4-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "31",
+          "pdfPage": 35,
+          "kind": "对话",
+          "targets": [
+            "I’m hungry",
+            "I want ...",
+            "rice and vegetables"
+          ],
+          "lessonIds": [
+            "english-b4-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b4-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "32",
+          "pdfPage": 36,
+          "kind": "对话",
+          "targets": [
+            "I’m a cat",
+            "I want fish"
+          ],
+          "lessonIds": [
+            "english-b4-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b4-letters-coverage",
+          "title": "Lesson 3 Letters in life",
+          "printedPages": "32",
+          "pdfPage": 36,
+          "kind": "词汇",
+          "targets": [
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "lessonIds": [
+            "english-b4-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "有具体字形/标识观察和题目，非只显示字母表；原标识插图及原录音未接入。"
+        },
+        {
+          "id": "english-b4-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "33",
+          "pdfPage": 37,
+          "kind": "复习",
+          "targets": [
+            "rice",
+            "noodles",
+            "vegetables",
+            "fish",
+            "chicken",
+            "eggs",
+            "I’m hungry",
+            "I want ...",
+            "rice and vegetables"
+          ],
+          "lessonIds": [
+            "english-b4-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-b4-story-coverage",
+          "title": "Story Time",
+          "printedPages": "34—35",
+          "pdfPage": 38,
+          "kind": "故事",
+          "targets": [
+            "I want noodles/rice/vegetables/fish/chicken",
+            "I’m hungry"
+          ],
+          "lessonIds": [
+            "english-b4-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-b5-opening",
+          "title": "Drink开篇情境",
+          "printedPages": "36—37",
+          "pdfPage": 40,
+          "kind": "对话",
+          "targets": [
+            "I’m thirsty",
+            "Do you want water?",
+            "Yes, please. / No, thanks."
+          ],
+          "lessonIds": [
+            "english-b5-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-b5-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "36—43",
+          "pdfPage": 40,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b5-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "38",
+          "pdfPage": 42,
+          "kind": "词汇",
+          "targets": [
+            "water",
+            "juice",
+            "milk",
+            "tea"
+          ],
+          "lessonIds": [
+            "english-b5-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b5-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "38",
+          "pdfPage": 42,
+          "kind": "歌谣",
+          "targets": [
+            "Water，juice，milk，tea；听清一杯，再换一杯。"
+          ],
+          "lessonIds": [
+            "english-b5-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b5-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "39",
+          "pdfPage": 43,
+          "kind": "对话",
+          "targets": [
+            "I’m thirsty",
+            "Do you want water?",
+            "Yes, please. / No, thanks."
+          ],
+          "lessonIds": [
+            "english-b5-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b5-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "40",
+          "pdfPage": 44,
+          "kind": "对话",
+          "targets": [
+            "I’m hungry/thirsty",
+            "Do you want ...?"
+          ],
+          "lessonIds": [
+            "english-b5-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b5-letters-coverage",
+          "title": "Lesson 3 Letters in life",
+          "printedPages": "40",
+          "pdfPage": 44,
+          "kind": "词汇",
+          "targets": [
+            "Q",
+            "R",
+            "S",
+            "T",
+            "U"
+          ],
+          "lessonIds": [
+            "english-b5-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "有具体字形/标识观察和题目，非只显示字母表；原标识插图及原录音未接入。"
+        },
+        {
+          "id": "english-b5-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "41",
+          "pdfPage": 45,
+          "kind": "复习",
+          "targets": [
+            "water",
+            "juice",
+            "milk",
+            "tea",
+            "I’m thirsty",
+            "Do you want water?",
+            "Yes, please. / No, thanks."
+          ],
+          "lessonIds": [
+            "english-b5-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-b5-story-coverage",
+          "title": "Story Time",
+          "printedPages": "42—43",
+          "pdfPage": 46,
+          "kind": "故事",
+          "targets": [
+            "Do you want ...?",
+            "Yes, please",
+            "Oh! A cat!"
+          ],
+          "lessonIds": [
+            "english-b5-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-b6-opening",
+          "title": "Clothes开篇情境",
+          "printedPages": "44—45",
+          "pdfPage": 48,
+          "kind": "对话",
+          "targets": [
+            "I like your skirt/T-shirt",
+            "Thank you",
+            "Look at my dress"
+          ],
+          "lessonIds": [
+            "english-b6-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创情境讲解对应开篇语言；未重制完整开篇插图/原录音，不能视为逐项原书活动完全实现。"
+        },
+        {
+          "id": "english-b6-audio-gap",
+          "title": "原教材听力及原曲资源",
+          "printedPages": "44—51",
+          "pdfPage": 48,
+          "kind": "原音频",
+          "targets": [],
+          "lessonIds": [],
+          "status": "planned",
+          "note": "原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b6-vocabulary",
+          "title": "Lesson 1 词语、听辨与活动",
+          "printedPages": "46",
+          "pdfPage": 50,
+          "kind": "词汇",
+          "targets": [
+            "shirt",
+            "T-shirt",
+            "skirt",
+            "dress",
+            "socks",
+            "shorts"
+          ],
+          "lessonIds": [
+            "english-b6-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b6-chant-coverage",
+          "title": "Lesson 1 A/C 歌谣",
+          "printedPages": "46",
+          "pdfPage": 50,
+          "kind": "歌谣",
+          "targets": [
+            "Shirt，T-shirt，skirt，dress；socks和shorts，听清再选。"
+          ],
+          "lessonIds": [
+            "english-b6-lesson1"
+          ],
+          "status": "sample-ready",
+          "note": "已实现围绕对应词句的原创节奏任务与人工观察，不是原chant完整复刻。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b6-lesson2-coverage",
+          "title": "Lesson 2 对话与应用",
+          "printedPages": "47",
+          "pdfPage": 51,
+          "kind": "对话",
+          "targets": [
+            "I like your skirt/T-shirt",
+            "Thank you",
+            "Look at my dress"
+          ],
+          "lessonIds": [
+            "english-b6-lesson2"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b6-lesson3-coverage",
+          "title": "Lesson 3 应用活动",
+          "printedPages": "48",
+          "pdfPage": 52,
+          "kind": "对话",
+          "targets": [
+            "Look at my shirt. It’s blue.",
+            "I like your ..."
+          ],
+          "lessonIds": [
+            "english-b6-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "原创配套样例；中文、文字或图示支架题不代表独立听力或口语掌握。"
+        },
+        {
+          "id": "english-b6-letters-coverage",
+          "title": "Lesson 3 Letters in life",
+          "printedPages": "48",
+          "pdfPage": 52,
+          "kind": "词汇",
+          "targets": [
+            "V",
+            "W",
+            "X",
+            "Y",
+            "Z"
+          ],
+          "lessonIds": [
+            "english-b6-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "有具体字形/标识观察和题目，非只显示字母表；原标识插图及原录音未接入。"
+        },
+        {
+          "id": "english-b6-review-coverage",
+          "title": "Review & Rewards",
+          "printedPages": "49",
+          "pdfPage": 53,
+          "kind": "复习",
+          "targets": [
+            "shirt",
+            "T-shirt",
+            "skirt",
+            "dress",
+            "socks",
+            "shorts",
+            "I like your skirt/T-shirt",
+            "Thank you",
+            "Look at my dress"
+          ],
+          "lessonIds": [
+            "english-b6-review"
+          ],
+          "status": "sample-ready",
+          "note": "有原创综合回忆与逐项人工观察；原书贴纸扫描与拖拽粘贴未实现，参与奖励不等于掌握。"
+        },
+        {
+          "id": "english-b6-story-coverage",
+          "title": "Story Time",
+          "printedPages": "50—51",
+          "pdfPage": 54,
+          "kind": "故事",
+          "targets": [
+            "red hat",
+            "orange T-shirt",
+            "green shorts",
+            "yellow skirt",
+            "blue socks",
+            "purple shoes"
+          ],
+          "lessonIds": [
+            "english-b6-story"
+          ],
+          "status": "sample-ready",
+          "note": "已提供与原故事具体事件对应的原创讲解、理解题和复述观察，不复制完整分镜；原故事原声和逐句原文跟读未接入。"
+        },
+        {
+          "id": "english-b-revision2-coverage",
+          "title": "Revision 2",
+          "printedPages": "52—53",
+          "pdfPage": 56,
+          "kind": "复习",
+          "targets": [
+            "Food",
+            "Drink",
+            "Clothes"
+          ],
+          "lessonIds": [
+            "english-b-revision2"
+          ],
+          "status": "sample-ready",
+          "note": "有跨单元词句选择题与换材料人工任务，原书骰子棋盘与原音频未数字化。"
+        },
+        {
+          "id": "english-b1-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "54",
+          "pdfPage": 58,
+          "kind": "歌谣",
+          "targets": [
+            "On，in，under；放一次，说一次，换个位置。"
+          ],
+          "lessonIds": [
+            "english-b1-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b2-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "55",
+          "pdfPage": 59,
+          "kind": "歌谣",
+          "targets": [
+            "Near，behind，换位置；问一问，再指一指。"
+          ],
+          "lessonIds": [
+            "english-b2-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b3-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "55",
+          "pdfPage": 59,
+          "kind": "歌谣",
+          "targets": [
+            "Can I have a ball？Sure，轮到你；换个玩具再请求。"
+          ],
+          "lessonIds": [
+            "english-b3-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b4-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "56",
+          "pdfPage": 60,
+          "kind": "歌谣",
+          "targets": [
+            "I’m hungry，I want rice；换一份，自己说。"
+          ],
+          "lessonIds": [
+            "english-b4-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b5-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "57",
+          "pdfPage": 61,
+          "kind": "歌谣",
+          "targets": [
+            "Do you want water？Yes, please；换一杯，听你来答。"
+          ],
+          "lessonIds": [
+            "english-b5-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        },
+        {
+          "id": "english-b6-song-coverage",
+          "title": "唱读与歌曲语言练习",
+          "printedPages": "57",
+          "pdfPage": 61,
+          "kind": "歌谣",
+          "targets": [
+            "I like your shirt，Thank you；换一件，再来说。"
+          ],
+          "lessonIds": [
+            "english-b6-lesson3"
+          ],
+          "status": "sample-ready",
+          "note": "上册对应Lesson 3歌曲目标，下册结合附录补充歌曲；提供实际原创语言唱读/拍节奏，不按原旋律演唱。原教材录音、原歌曲旋律与原演唱未接入；浏览器合成语音和原创拍节奏练习均不等于原录音。"
+        }
+      ]
+    }
+  ]
+}

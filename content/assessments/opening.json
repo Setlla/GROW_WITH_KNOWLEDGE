@@ -1,0 +1,1224 @@
+{
+  "math-count": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "math-count-context-1-q1",
+          "prompt": "小盘里有两颗草莓，又放来一颗。现在把它们逐个数完，一共有几颗？",
+          "childPrompt": "小盘里有两颗草莓，又放来一颗。现在把它们逐个数完，一共有几颗？",
+          "options": [
+            "4颗",
+            "3颗",
+            "2颗"
+          ],
+          "answer": 1,
+          "explanation": "两颗和新放的一颗逐个数是1、2、3。"
+        },
+        {
+          "id": "math-count-context-1-q2",
+          "prompt": "◆ ◆ ◆ ◆ 一共有几个菱形？",
+          "childPrompt": "◆ ◆ ◆ ◆ 一共有几个菱形？",
+          "options": [
+            "3个",
+            "5个",
+            "4个"
+          ],
+          "answer": 2,
+          "explanation": "每个只数一次，最后数到4。"
+        },
+        {
+          "id": "math-count-context-1-q3",
+          "prompt": "6个瓶盖从一排摆成一个圈，没有增减，现在有几个？",
+          "childPrompt": "6个瓶盖从一排摆成一个圈，没有增减，现在有几个？",
+          "options": [
+            "6个",
+            "更多了",
+            "更少了"
+          ],
+          "answer": 0,
+          "explanation": "只改变排列，总数不变。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "math-count-context-2-q1",
+          "prompt": "■ ■ 一共有几个方块？",
+          "childPrompt": "■ ■ 一共有几个方块？",
+          "options": [
+            "1个",
+            "3个",
+            "2个"
+          ],
+          "answer": 2,
+          "explanation": "逐个数到2，总数是2。"
+        },
+        {
+          "id": "math-count-context-2-q2",
+          "prompt": "○ ○ ○ ○ ○ ○ 一共有几个空心圆？",
+          "childPrompt": "○ ○ ○ ○ ○ ○ 一共有几个空心圆？",
+          "options": [
+            "6个",
+            "5个",
+            "7个"
+          ],
+          "answer": 0,
+          "explanation": "每个圆只数一次，最后数到6。"
+        },
+        {
+          "id": "math-count-context-2-q3",
+          "prompt": "3块饼干由挤在一起改为分开放，没吃也没添，现在有几块？",
+          "childPrompt": "3块饼干由挤在一起改为分开放，没吃也没添，现在有几块？",
+          "options": [
+            "2块",
+            "3块",
+            "4块"
+          ],
+          "answer": 1,
+          "explanation": "摆放间隔不改变原有数量。"
+        }
+      ]
+    }
+  ],
+  "math-pair": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "math-pair-context-1-q1",
+          "prompt": "3个玩偶，每个要1顶帽子，只有2顶帽子。帽子够吗？",
+          "childPrompt": "3个玩偶，每个要1顶帽子，只有2顶帽子。帽子够吗？",
+          "options": [
+            "多1顶",
+            "少1顶",
+            "正好够"
+          ],
+          "answer": 1,
+          "explanation": "一一配对后还有一个玩偶没帽子。"
+        },
+        {
+          "id": "math-pair-context-1-q2",
+          "prompt": "4支蜡笔配4个笔套，每支配一个，会怎样？",
+          "childPrompt": "4支蜡笔配4个笔套，每支配一个，会怎样？",
+          "options": [
+            "少一个笔套",
+            "多一个笔套",
+            "正好配完"
+          ],
+          "answer": 2,
+          "explanation": "两边都是4，一一配对没有剩余。"
+        },
+        {
+          "id": "math-pair-context-1-q3",
+          "prompt": "2只小熊和3张椅子，每只坐一张，还剩几张？",
+          "childPrompt": "2只小熊和3张椅子，每只坐一张，还剩几张？",
+          "options": [
+            "1张",
+            "0张",
+            "2张"
+          ],
+          "answer": 0,
+          "explanation": "两只熊配两张椅子，剩一张。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "math-pair-context-2-q1",
+          "prompt": "5只杯子配3个杯垫，每杯一个，够吗？",
+          "childPrompt": "5只杯子配3个杯垫，每杯一个，够吗？",
+          "options": [
+            "刚好够",
+            "多2个",
+            "不够，还差2个"
+          ],
+          "answer": 2,
+          "explanation": "配完三对，还有两只杯子没有杯垫。"
+        },
+        {
+          "id": "math-pair-context-2-q2",
+          "prompt": "3个孩子配3把小勺，会怎样？",
+          "childPrompt": "3个孩子配3把小勺，会怎样？",
+          "options": [
+            "每人正好一把",
+            "少一把",
+            "多一把"
+          ],
+          "answer": 0,
+          "explanation": "一人一勺，没有剩余。"
+        },
+        {
+          "id": "math-pair-context-2-q3",
+          "prompt": "4个纸盒和5个盖子，每盒一个盖，还剩几个盖子？",
+          "childPrompt": "4个纸盒和5个盖子，每盒一个盖，还剩几个盖子？",
+          "options": [
+            "2个",
+            "1个",
+            "0个"
+          ],
+          "answer": 1,
+          "explanation": "配成4对后，盖子剩1个。"
+        }
+      ]
+    }
+  ],
+  "math-compare": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "math-compare-context-1-q1",
+          "prompt": "甲盘2个大橘子，乙盘5个小橘子，哪盘橘子个数多？",
+          "childPrompt": "甲盘2个大橘子，乙盘5个小橘子，哪盘橘子个数多？",
+          "options": [
+            "一样多",
+            "乙盘",
+            "甲盘"
+          ],
+          "answer": 1,
+          "explanation": "比较个数，5比2多，不看大小。"
+        },
+        {
+          "id": "math-compare-context-1-q2",
+          "prompt": "3块积木摆很长，4块积木挤在一起，哪组个数多？",
+          "childPrompt": "3块积木摆很长，4块积木挤在一起，哪组个数多？",
+          "options": [
+            "3块的一组",
+            "一样多",
+            "4块的一组"
+          ],
+          "answer": 2,
+          "explanation": "摆放长度不是个数，4比3多。"
+        },
+        {
+          "id": "math-compare-context-1-q3",
+          "prompt": "红卡4张，蓝卡4张，个数怎样？",
+          "childPrompt": "红卡4张，蓝卡4张，个数怎样？",
+          "options": [
+            "一样多",
+            "红卡多",
+            "蓝卡多"
+          ],
+          "answer": 0,
+          "explanation": "两组都是4，一一配对没有剩余。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "math-compare-context-2-q1",
+          "prompt": "甲有6颗小珠，乙有3颗大珠，谁的颗数多？",
+          "childPrompt": "甲有6颗小珠，乙有3颗大珠，谁的颗数多？",
+          "options": [
+            "乙",
+            "一样多",
+            "甲"
+          ],
+          "answer": 2,
+          "explanation": "6颗比3颗多，大小不能代替颗数。"
+        },
+        {
+          "id": "math-compare-context-2-q2",
+          "prompt": "2只杯子比5只杯子怎样？",
+          "childPrompt": "2只杯子比5只杯子怎样？",
+          "options": [
+            "少",
+            "多",
+            "一样多"
+          ],
+          "answer": 0,
+          "explanation": "2比5少。"
+        },
+        {
+          "id": "math-compare-context-2-q3",
+          "prompt": "5张纸靠拢摆，另外5张纸分散摆，张数怎样？",
+          "childPrompt": "5张纸靠拢摆，另外5张纸分散摆，张数怎样？",
+          "options": [
+            "靠拢的多",
+            "一样多",
+            "分散的多"
+          ],
+          "answer": 1,
+          "explanation": "没有增减，两组同为5张。"
+        }
+      ]
+    }
+  ],
+  "math-up-down": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "math-up-down-context-1-q1",
+          "prompt": "书放在盒子上方。以盒子作参照，书在哪里？",
+          "childPrompt": "书放在盒子上方。以盒子作参照，书在哪里？",
+          "options": [
+            "里面",
+            "上面",
+            "下面"
+          ],
+          "answer": 1,
+          "explanation": "参照物是盒子，书在它上面。"
+        },
+        {
+          "id": "math-up-down-context-1-q2",
+          "prompt": "小猫在桌子下，桌子相对小猫在哪里？",
+          "childPrompt": "小猫在桌子下，桌子相对小猫在哪里？",
+          "options": [
+            "下面",
+            "里面",
+            "上面"
+          ],
+          "answer": 2,
+          "explanation": "互换参照物，桌子在小猫上面。"
+        },
+        {
+          "id": "math-up-down-context-1-q3",
+          "prompt": "从上到下是苹果、梨、香蕉。梨相对香蕉在哪里？",
+          "childPrompt": "从上到下是苹果、梨、香蕉。梨相对香蕉在哪里？",
+          "options": [
+            "上面",
+            "下面",
+            "无法判断"
+          ],
+          "answer": 0,
+          "explanation": "梨排在香蕉上方。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "math-up-down-context-2-q1",
+          "prompt": "灯在床的上方。以灯为参照，床在哪里？",
+          "childPrompt": "灯在床的上方。以灯为参照，床在哪里？",
+          "options": [
+            "上面",
+            "灯里",
+            "下面"
+          ],
+          "answer": 2,
+          "explanation": "床在灯下方。"
+        },
+        {
+          "id": "math-up-down-context-2-q2",
+          "prompt": "从上到下排着红、黄、蓝三个方块，蓝相对黄在哪里？",
+          "childPrompt": "从上到下排着红、黄、蓝三个方块，蓝相对黄在哪里？",
+          "options": [
+            "下面",
+            "上面",
+            "相同位置"
+          ],
+          "answer": 0,
+          "explanation": "蓝排在黄下方。"
+        },
+        {
+          "id": "math-up-down-context-2-q3",
+          "prompt": "球在椅子下面，应该按哪个参照物找？",
+          "childPrompt": "球在椅子下面，应该按哪个参照物找？",
+          "options": [
+            "窗户",
+            "椅子",
+            "天花板"
+          ],
+          "answer": 1,
+          "explanation": "位置描述明确以椅子为参照。"
+        }
+      ]
+    }
+  ],
+  "math-front-back": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "math-front-back-context-1-q1",
+          "prompt": "队伍向门口走，从门口往后是兔、猫、狗。谁在猫前面？",
+          "childPrompt": "队伍向门口走，从门口往后是兔、猫、狗。谁在猫前面？",
+          "options": [
+            "都在后面",
+            "兔",
+            "狗"
+          ],
+          "answer": 1,
+          "explanation": "朝门口的一侧是队伍前方。"
+        },
+        {
+          "id": "math-front-back-context-1-q2",
+          "prompt": "大家朝右走，左到右站着熊、鹿、鸟。谁在最后？",
+          "childPrompt": "大家朝右走，左到右站着熊、鹿、鸟。谁在最后？",
+          "options": [
+            "鸟",
+            "鹿",
+            "熊"
+          ],
+          "answer": 2,
+          "explanation": "右侧是前方，最左的熊在队尾。"
+        },
+        {
+          "id": "math-front-back-context-1-q3",
+          "prompt": "只说两人左右站着，没说朝哪走，能判定谁在前吗？",
+          "childPrompt": "只说两人左右站着，没说朝哪走，能判定谁在前吗？",
+          "options": [
+            "还需要朝向",
+            "左边一定在前",
+            "右边一定在前"
+          ],
+          "answer": 0,
+          "explanation": "判断队伍前后需要知道朝向。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "math-front-back-context-2-q1",
+          "prompt": "大家向左走，左到右站着鸭、鸡、鹅。谁在鸡后面？",
+          "childPrompt": "大家向左走，左到右站着鸭、鸡、鹅。谁在鸡后面？",
+          "options": [
+            "鸭",
+            "都在前面",
+            "鹅"
+          ],
+          "answer": 2,
+          "explanation": "朝左是前方，鸡右侧的鹅在后面。"
+        },
+        {
+          "id": "math-front-back-context-2-q2",
+          "prompt": "队伍从前往后是红、蓝、绿，谁在红后面紧挨着？",
+          "childPrompt": "队伍从前往后是红、蓝、绿，谁在红后面紧挨着？",
+          "options": [
+            "蓝",
+            "绿",
+            "没有人"
+          ],
+          "answer": 0,
+          "explanation": "蓝紧跟红。"
+        },
+        {
+          "id": "math-front-back-context-2-q3",
+          "prompt": "队伍转身朝相反方向，原来的队尾现在怎样？",
+          "childPrompt": "队伍转身朝相反方向，原来的队尾现在怎样？",
+          "options": [
+            "所有人消失",
+            "成为队首",
+            "仍一定是队尾"
+          ],
+          "answer": 1,
+          "explanation": "朝向改变会改变队伍前后。"
+        }
+      ]
+    }
+  ],
+  "math-left-right": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "math-left-right-context-1-q1",
+          "prompt": "和你同向的大人举右手，你也要举自己的哪只手？",
+          "childPrompt": "和你同向的大人举右手，你也要举自己的哪只手？",
+          "options": [
+            "都不举",
+            "右手",
+            "左手"
+          ],
+          "answer": 1,
+          "explanation": "同向示范可对应自己的右手。"
+        },
+        {
+          "id": "math-left-right-context-1-q2",
+          "prompt": "你向前站好，右手边放书，书相对你在哪里？",
+          "childPrompt": "你向前站好，右手边放书，书相对你在哪里？",
+          "options": [
+            "左边",
+            "后面",
+            "右边"
+          ],
+          "answer": 2,
+          "explanation": "以你身体为参照，在右手一侧就是右边。"
+        },
+        {
+          "id": "math-left-right-context-1-q3",
+          "prompt": "面对面的大人举右手，能只照着画面同一边举就判断自己右手吗？",
+          "childPrompt": "面对面的大人举右手，能只照着画面同一边举就判断自己右手吗？",
+          "options": [
+            "不能，要确认自己身体",
+            "一定可以",
+            "左边永远就是右手"
+          ],
+          "answer": 0,
+          "explanation": "面对面会镜像，先确认自己的左右。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "math-left-right-context-2-q1",
+          "prompt": "以自己为参照，左手边放杯子，杯子在哪里？",
+          "childPrompt": "以自己为参照，左手边放杯子，杯子在哪里？",
+          "options": [
+            "右边",
+            "后面",
+            "左边"
+          ],
+          "answer": 2,
+          "explanation": "以自己的左手一侧确定左边。"
+        },
+        {
+          "id": "math-left-right-context-2-q2",
+          "prompt": "向前站好，右边是椅子。你转身后还要说位置，应怎样？",
+          "childPrompt": "向前站好，右边是椅子。你转身后还要说位置，应怎样？",
+          "options": [
+            "重新按自己的身体判断",
+            "永远说右边",
+            "永远说左边"
+          ],
+          "answer": 0,
+          "explanation": "转身后身体参照改变，应重新判断。"
+        },
+        {
+          "id": "math-left-right-context-2-q3",
+          "prompt": "想分清自己的左右，先确认什么？",
+          "childPrompt": "想分清自己的左右，先确认什么？",
+          "options": [
+            "物品大小",
+            "自己的左手和右手",
+            "图片颜色"
+          ],
+          "answer": 1,
+          "explanation": "左右先以约定参照和自己的身体判断。"
+        }
+      ]
+    }
+  ],
+  "math-position-use": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "math-position-use-context-1-q1",
+          "prompt": "杯子在盒子左边，球在盒子右边。要拿右边的，应拿什么？",
+          "childPrompt": "杯子在盒子左边，球在盒子右边。要拿右边的，应拿什么？",
+          "options": [
+            "盒子",
+            "球",
+            "杯子"
+          ],
+          "answer": 1,
+          "explanation": "参照物是盒子，右边的是球。"
+        },
+        {
+          "id": "math-position-use-context-1-q2",
+          "prompt": "要求把小熊放在椅子下面，应放哪里？",
+          "childPrompt": "要求把小熊放在椅子下面，应放哪里？",
+          "options": [
+            "椅子上面",
+            "桌子里面",
+            "椅子下方"
+          ],
+          "answer": 2,
+          "explanation": "按明确的参照物椅子摆放。"
+        },
+        {
+          "id": "math-position-use-context-1-q3",
+          "prompt": "“放在旁边”没有说谁的旁边，最好先怎样？",
+          "childPrompt": "“放在旁边”没有说谁的旁边，最好先怎样？",
+          "options": [
+            "问清参照物",
+            "随便放",
+            "只看颜色"
+          ],
+          "answer": 0,
+          "explanation": "位置要求不明确时可以先问清楚。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "math-position-use-context-2-q1",
+          "prompt": "从上到下是鸟、猫、鱼，要求拿猫下面的，应拿谁？",
+          "childPrompt": "从上到下是鸟、猫、鱼，要求拿猫下面的，应拿谁？",
+          "options": [
+            "鸟",
+            "猫",
+            "鱼"
+          ],
+          "answer": 2,
+          "explanation": "鱼在猫下面。"
+        },
+        {
+          "id": "math-position-use-context-2-q2",
+          "prompt": "队伍向门口走，要求站到小兔后面，要先看什么？",
+          "childPrompt": "队伍向门口走，要求站到小兔后面，要先看什么？",
+          "options": [
+            "队伍朝向和小兔位置",
+            "小兔颜色",
+            "谁个头高"
+          ],
+          "answer": 0,
+          "explanation": "前后与朝向及参照物有关。"
+        },
+        {
+          "id": "math-position-use-context-2-q3",
+          "prompt": "要求放到自己的左手边，应以谁作参照？",
+          "childPrompt": "要求放到自己的左手边，应以谁作参照？",
+          "options": [
+            "墙上照片",
+            "自己",
+            "面对面的大人"
+          ],
+          "answer": 1,
+          "explanation": "“自己的左手边”以自己的身体确定。"
+        }
+      ]
+    }
+  ],
+  "chinese-world-1": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "chinese-world-1-context-1-q1",
+          "prompt": "听一听：天。找到这个字。",
+          "childPrompt": "听一听：天。找到这个字。",
+          "options": [
+            "地",
+            "天",
+            "人"
+          ],
+          "answer": 1,
+          "explanation": "天表示天空，也能组成天气。"
+        },
+        {
+          "id": "chinese-world-1-context-1-q2",
+          "prompt": "听一听：我。找到这个字。",
+          "childPrompt": "听一听：我。找到这个字。",
+          "options": [
+            "你",
+            "他",
+            "我"
+          ],
+          "answer": 2,
+          "explanation": "我指说话的人自己。"
+        },
+        {
+          "id": "chinese-world-1-context-1-q3",
+          "prompt": "小雨对小明说“你先来”，你指谁？",
+          "childPrompt": "小雨对小明说“你先来”，你指谁？",
+          "options": [
+            "小明",
+            "小雨自己",
+            "所有人"
+          ],
+          "answer": 0,
+          "explanation": "你指听话的小明。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "chinese-world-1-context-2-q1",
+          "prompt": "听一听：地。找到这个字。",
+          "childPrompt": "听一听：地。找到这个字。",
+          "options": [
+            "天",
+            "人",
+            "地"
+          ],
+          "answer": 2,
+          "explanation": "地可以表示大地。"
+        },
+        {
+          "id": "chinese-world-1-context-2-q2",
+          "prompt": "小明说“我来读”，我指谁？",
+          "childPrompt": "小明说“我来读”，我指谁？",
+          "options": [
+            "小明自己",
+            "听话的人",
+            "小雨"
+          ],
+          "answer": 0,
+          "explanation": "我指说话者自己。"
+        },
+        {
+          "id": "chinese-world-1-context-2-q3",
+          "prompt": "小雨向小明介绍旁边的小华：“他是我的朋友。”他指谁？",
+          "childPrompt": "小雨向小明介绍旁边的小华：“他是我的朋友。”他指谁？",
+          "options": [
+            "小明",
+            "小华",
+            "小雨"
+          ],
+          "answer": 1,
+          "explanation": "他指谈论的另一个人。"
+        }
+      ]
+    }
+  ],
+  "chinese-elements-1": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "chinese-elements-1-context-1-q1",
+          "prompt": "听一听：五。找到这个字。",
+          "childPrompt": "听一听：五。找到这个字。",
+          "options": [
+            "二",
+            "五",
+            "三"
+          ],
+          "answer": 1,
+          "explanation": "五是表示数量5的汉字。"
+        },
+        {
+          "id": "chinese-elements-1-context-1-q2",
+          "prompt": "“一只猫”中，哪个字表示数量？",
+          "childPrompt": "“一只猫”中，哪个字表示数量？",
+          "options": [
+            "只",
+            "猫",
+            "一"
+          ],
+          "answer": 2,
+          "explanation": "一表示数量1。"
+        },
+        {
+          "id": "chinese-elements-1-context-1-q3",
+          "prompt": "听一听：四。找到这个字。",
+          "childPrompt": "听一听：四。找到这个字。",
+          "options": [
+            "四",
+            "五",
+            "二"
+          ],
+          "answer": 0,
+          "explanation": "四表示数量4。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "chinese-elements-1-context-2-q1",
+          "prompt": "听一听：三。找到这个字。",
+          "childPrompt": "听一听：三。找到这个字。",
+          "options": [
+            "一",
+            "五",
+            "三"
+          ],
+          "answer": 2,
+          "explanation": "三表示数量3。"
+        },
+        {
+          "id": "chinese-elements-1-context-2-q2",
+          "prompt": "数量卡上写着“二”，它表示多少？",
+          "childPrompt": "数量卡上写着“二”，它表示多少？",
+          "options": [
+            "2",
+            "1",
+            "3"
+          ],
+          "answer": 0,
+          "explanation": "二表示数量2。"
+        },
+        {
+          "id": "chinese-elements-1-context-2-q3",
+          "prompt": "听一听：一。找到这个字。",
+          "childPrompt": "听一听：一。找到这个字。",
+          "options": [
+            "三",
+            "一",
+            "二"
+          ],
+          "answer": 1,
+          "explanation": "一表示数量1。"
+        }
+      ]
+    }
+  ],
+  "chinese-body-1": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "chinese-body-1-context-1-q1",
+          "prompt": "听一听：口。找到这个字。",
+          "childPrompt": "听一听：口。找到这个字。",
+          "options": [
+            "耳",
+            "口",
+            "目"
+          ],
+          "answer": 1,
+          "explanation": "口可指嘴。"
+        },
+        {
+          "id": "chinese-body-1-context-1-q2",
+          "prompt": "用耳朵听故事，下面哪个字是耳？",
+          "childPrompt": "用耳朵听故事，下面哪个字是耳？",
+          "options": [
+            "手",
+            "足",
+            "耳"
+          ],
+          "answer": 2,
+          "explanation": "耳表示耳朵。"
+        },
+        {
+          "id": "chinese-body-1-context-1-q3",
+          "prompt": "听一听：目。找到这个字。",
+          "childPrompt": "听一听：目。找到这个字。",
+          "options": [
+            "目",
+            "口",
+            "手"
+          ],
+          "answer": 0,
+          "explanation": "目可指眼睛。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "chinese-body-1-context-2-q1",
+          "prompt": "听一听：手。找到这个字。",
+          "childPrompt": "听一听：手。找到这个字。",
+          "options": [
+            "足",
+            "目",
+            "手"
+          ],
+          "answer": 2,
+          "explanation": "手是身体部位。"
+        },
+        {
+          "id": "chinese-body-1-context-2-q2",
+          "prompt": "听一听：足。找到这个字。",
+          "childPrompt": "听一听：足。找到这个字。",
+          "options": [
+            "足",
+            "口",
+            "耳"
+          ],
+          "answer": 0,
+          "explanation": "足可以指脚。"
+        },
+        {
+          "id": "chinese-body-1-context-2-q3",
+          "prompt": "“耳目”中的目与哪个部位有关？",
+          "childPrompt": "“耳目”中的目与哪个部位有关？",
+          "options": [
+            "嘴巴",
+            "眼睛",
+            "脚"
+          ],
+          "answer": 1,
+          "explanation": "目表示眼睛。"
+        }
+      ]
+    }
+  ],
+  "chinese-nature-1": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "chinese-nature-1-context-1-q1",
+          "prompt": "听一听：山。找到这个字。",
+          "childPrompt": "听一听：山。找到这个字。",
+          "options": [
+            "日",
+            "山",
+            "水"
+          ],
+          "answer": 1,
+          "explanation": "山是山峰的山。"
+        },
+        {
+          "id": "chinese-nature-1-context-1-q2",
+          "prompt": "“月光”中的哪个字是月？",
+          "childPrompt": "“月光”中的哪个字是月？",
+          "options": [
+            "光",
+            "日",
+            "月"
+          ],
+          "answer": 2,
+          "explanation": "月可以表示月亮。"
+        },
+        {
+          "id": "chinese-nature-1-context-1-q3",
+          "prompt": "听一听：田。找到这个字。",
+          "childPrompt": "听一听：田。找到这个字。",
+          "options": [
+            "田",
+            "禾",
+            "火"
+          ],
+          "answer": 0,
+          "explanation": "田表示田地。"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "chinese-nature-1-context-2-q1",
+          "prompt": "听一听：水。找到这个字。",
+          "childPrompt": "听一听：水。找到这个字。",
+          "options": [
+            "火",
+            "木",
+            "水"
+          ],
+          "answer": 2,
+          "explanation": "水是河水的水。"
+        },
+        {
+          "id": "chinese-nature-1-context-2-q2",
+          "prompt": "听一听：木。找到这个字。",
+          "childPrompt": "听一听：木。找到这个字。",
+          "options": [
+            "木",
+            "日",
+            "山"
+          ],
+          "answer": 0,
+          "explanation": "木与树木有关。"
+        },
+        {
+          "id": "chinese-nature-1-context-2-q3",
+          "prompt": "“日光”中的日与什么有关？",
+          "childPrompt": "“日光”中的日与什么有关？",
+          "options": [
+            "田地",
+            "太阳",
+            "水"
+          ],
+          "answer": 1,
+          "explanation": "日可表示太阳。"
+        }
+      ]
+    }
+  ],
+  "english-greetings": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "english-greetings-context-1-q1",
+          "prompt": "第一次见到朋友，可以说哪句？",
+          "childPrompt": "第一次见到朋友，可以说哪句？",
+          "options": [
+            "Three.",
+            "Hello!",
+            "Goodbye!"
+          ],
+          "answer": 1,
+          "explanation": "Hello用于见面问候。",
+          "spoken": "Hello!"
+        },
+        {
+          "id": "english-greetings-context-1-q2",
+          "prompt": "朋友说Hi，你可以怎样回应？",
+          "childPrompt": "朋友说Hi，你可以怎样回应？",
+          "options": [
+            "No toys.",
+            "Under the desk.",
+            "Hi!"
+          ],
+          "answer": 2,
+          "explanation": "Hi是简短问候。",
+          "spoken": "Hi!"
+        },
+        {
+          "id": "english-greetings-context-1-q3",
+          "prompt": "朋友要离开了，哪句合适？",
+          "childPrompt": "朋友要离开了，哪句合适？",
+          "options": [
+            "Goodbye!",
+            "Good morning!",
+            "A ruler."
+          ],
+          "answer": 0,
+          "explanation": "Goodbye用于告别。",
+          "spoken": "Goodbye!"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "english-greetings-context-2-q1",
+          "prompt": "听到Hello，通常在做什么？",
+          "childPrompt": "听到Hello，通常在做什么？",
+          "options": [
+            "问数量",
+            "点餐",
+            "打招呼"
+          ],
+          "answer": 2,
+          "explanation": "Hello是见面问候。",
+          "spoken": "Hello!"
+        },
+        {
+          "id": "english-greetings-context-2-q2",
+          "prompt": "你要离开教室，怎样告别？",
+          "childPrompt": "你要离开教室，怎样告别？",
+          "options": [
+            "Bye!",
+            "A cat.",
+            "Five."
+          ],
+          "answer": 0,
+          "explanation": "Bye是告别。",
+          "spoken": "Bye!"
+        },
+        {
+          "id": "english-greetings-context-2-q3",
+          "prompt": "新朋友向你说Hi，合适的回应是？",
+          "childPrompt": "新朋友向你说Hi，合适的回应是？",
+          "options": [
+            "A chair.",
+            "Hello!",
+            "I’m hungry."
+          ],
+          "answer": 1,
+          "explanation": "Hello或Hi都可以回应问候。",
+          "spoken": "Hi!"
+        }
+      ]
+    }
+  ],
+  "english-name": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "english-name-context-1-q1",
+          "prompt": "别人问What’s your name，你叫May，可以怎样答？",
+          "childPrompt": "别人问What’s your name，你叫May，可以怎样答？",
+          "options": [
+            "It’s blue.",
+            "My name is May.",
+            "I have a book."
+          ],
+          "answer": 1,
+          "explanation": "姓名问题用自己的名字回答。",
+          "spoken": "What's your name?"
+        },
+        {
+          "id": "english-name-context-1-q2",
+          "prompt": "I’m Ben介绍了什么？",
+          "childPrompt": "I’m Ben介绍了什么？",
+          "options": [
+            "自己的年龄",
+            "书的颜色",
+            "自己的名字Ben"
+          ],
+          "answer": 2,
+          "explanation": "I’m加名字可作自我介绍。",
+          "spoken": "I'm Ben."
+        },
+        {
+          "id": "english-name-context-1-q3",
+          "prompt": "想知道新伙伴姓名，应问？",
+          "childPrompt": "想知道新伙伴姓名，应问？",
+          "options": [
+            "What’s your name?",
+            "How many?",
+            "What colour is it?"
+          ],
+          "answer": 0,
+          "explanation": "name表示姓名。",
+          "spoken": "What's your name?"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "english-name-context-2-q1",
+          "prompt": "你叫Sam，要自我介绍可说？",
+          "childPrompt": "你叫Sam，要自我介绍可说？",
+          "options": [
+            "It’s a dog.",
+            "Four.",
+            "I’m Sam."
+          ],
+          "answer": 2,
+          "explanation": "I’m加名字介绍自己。",
+          "spoken": "I'm Sam."
+        },
+        {
+          "id": "english-name-context-2-q2",
+          "prompt": "My name is June里名字是什么？",
+          "childPrompt": "My name is June里名字是什么？",
+          "options": [
+            "June",
+            "My",
+            "Name"
+          ],
+          "answer": 0,
+          "explanation": "名字在My name is后面。",
+          "spoken": "My name is June."
+        },
+        {
+          "id": "english-name-context-2-q3",
+          "prompt": "别人问你姓名，要说谁的名字？",
+          "childPrompt": "别人问你姓名，要说谁的名字？",
+          "options": [
+            "猫的",
+            "自己的",
+            "老师的"
+          ],
+          "answer": 1,
+          "explanation": "your指听话的人，回答自己的名字。",
+          "spoken": "What's your name?"
+        }
+      ]
+    }
+  ],
+  "english-day-greetings": [
+    {
+      "id": "context-1",
+      "title": "换情境题组1",
+      "questions": [
+        {
+          "id": "english-day-greetings-context-1-q1",
+          "prompt": "早饭后到学校，怎样问候？",
+          "childPrompt": "早饭后到学校，怎样问候？",
+          "options": [
+            "Goodbye!",
+            "Good morning!",
+            "Good afternoon!"
+          ],
+          "answer": 1,
+          "explanation": "morning指早上。",
+          "spoken": "Good morning!"
+        },
+        {
+          "id": "english-day-greetings-context-1-q2",
+          "prompt": "午饭后见朋友，怎样问候？",
+          "childPrompt": "午饭后见朋友，怎样问候？",
+          "options": [
+            "Good morning!",
+            "Good night!",
+            "Good afternoon!"
+          ],
+          "answer": 2,
+          "explanation": "afternoon指下午。",
+          "spoken": "Good afternoon!"
+        },
+        {
+          "id": "english-day-greetings-context-1-q3",
+          "prompt": "Good morning在什么时候说？",
+          "childPrompt": "Good morning在什么时候说？",
+          "options": [
+            "早上见面",
+            "下午见面",
+            "睡前告别"
+          ],
+          "answer": 0,
+          "explanation": "morning是早晨。",
+          "spoken": "Good morning!"
+        }
+      ]
+    },
+    {
+      "id": "context-2",
+      "title": "换情境题组2",
+      "questions": [
+        {
+          "id": "english-day-greetings-context-2-q1",
+          "prompt": "Good afternoon表示什么？",
+          "childPrompt": "Good afternoon表示什么？",
+          "options": [
+            "早上好",
+            "晚安",
+            "下午好"
+          ],
+          "answer": 2,
+          "explanation": "afternoon是下午。",
+          "spoken": "Good afternoon!"
+        },
+        {
+          "id": "english-day-greetings-context-2-q2",
+          "prompt": "上午去图书馆见到伙伴，可说？",
+          "childPrompt": "上午去图书馆见到伙伴，可说？",
+          "options": [
+            "Good morning!",
+            "Good afternoon!",
+            "I want milk."
+          ],
+          "answer": 0,
+          "explanation": "上午用morning问候。",
+          "spoken": "Good morning!"
+        },
+        {
+          "id": "english-day-greetings-context-2-q3",
+          "prompt": "下午活动刚开始，与老师见面可说？",
+          "childPrompt": "下午活动刚开始，与老师见面可说？",
+          "options": [
+            "Goodbye!",
+            "Good afternoon!",
+            "Good morning!"
+          ],
+          "answer": 1,
+          "explanation": "下午见面可用Good afternoon。",
+          "spoken": "Good afternoon!"
+        }
+      ]
+    }
+  ]
+}

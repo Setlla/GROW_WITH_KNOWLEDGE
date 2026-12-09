@@ -1,0 +1,22 @@
+__pycache__/
+.venv/
+data/
+resources/textbooks/
+resources/previews/
+*.part
+test-results/
+
+# Local textbook originals, derivative scans/text, and download machine reports.
+docs/教材核查/*.pdf
+docs/教材核查/*.png
+docs/教材核查/*提取.txt
+resources/extracted/
+resources/download-report.json
+
+# Credentials and local tooling.
+.env
+.env.*
+!.env.example
+.netlify/
+node_modules/
+*.log
